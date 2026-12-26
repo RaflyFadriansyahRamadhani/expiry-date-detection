@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+
+# output notebook
+hasil_bridged/
+hasil_pengujian.csv
+.ipynb_checkpoints/
+*.pyc
+__pycache__/

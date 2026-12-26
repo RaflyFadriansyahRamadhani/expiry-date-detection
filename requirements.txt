@@ -1,0 +1,6 @@
+easyocr>=1.7.0
+python-Levenshtein>=0.25.0
+inference-sdk>=0.20.0
+opencv-python>=4.9.0
+pandas>=2.0.0
+numpy>=1.26.0
