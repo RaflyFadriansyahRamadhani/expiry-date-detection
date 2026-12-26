@@ -63,12 +63,25 @@ It also fails in ways worth knowing about:
   not a measured success rate.
 - It depends on the Roboflow hosted API for the detection step.
 
+## Sample images
+
+`samples/` holds six photos from the dataset behind this project, so the kind of input the
+pipeline expects is visible without opening Roboflow: close-ups of the printed date on cans
+and packaging, most of them dot-matrix on metal or curved surfaces.
+
+They come from the Roboflow project **Expiry Date Detection 2 (data Primer)** in the
+workspace `rafly-fadriansyah-ramadhani-fadri`, published at
+<https://universe.roboflow.com/rafly-fadriansyah-ramadhani-fadri/expiry-date-detection-2-data-primer>
+under CC BY 4.0. The copies here are resized to 1600 px on the long side and have their
+EXIF metadata (including location) removed; nothing else was changed.
+
 ## Files
 
 ```
 expiry_date_detection.ipynb   the notebook
 requirements.txt              Python packages
 .env.example                  environment variables it reads
+samples/                      six sample photos from the dataset
 ```
 
 ## Requirements
